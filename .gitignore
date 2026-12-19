@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.*
+*.local
+*.pem
+*.key
+credentials.json
+
+# Python / Node temporary files
+__pycache__/
+*.pyc
+node_modules/

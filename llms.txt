@@ -1,0 +1,24 @@
+# sps_superintendent — Public-Record Profile & Policy Simulation Kit
+> Independent, source-verified dossier on Seattle Public Schools Superintendent Ben Shuldiner (cutoff: 2026-12-19). All simulated reactions must be labeled [INFERRED SIMULATION].
+
+## Primary Entry Points
+- Interactive HTML Report: https://tboats.github.io/sps_superintendent/
+- Standalone Simulation System Prompt (plain text): https://raw.githubusercontent.com/tboats/sps_superintendent/main/prompt.txt
+- Structured Persona Spec (JSON): https://raw.githubusercontent.com/tboats/sps_superintendent/main/data/persona-spec.json
+- Full Markdown Simulation Prompt: https://raw.githubusercontent.com/tboats/sps_superintendent/main/simulation-prompt.md
+
+## Analysis Documents
+- Master Profile: https://raw.githubusercontent.com/tboats/sps_superintendent/main/profile.md
+- 23-Year School Closures Analysis: https://raw.githubusercontent.com/tboats/sps_superintendent/main/school-closures-analysis.md
+- Dry-Run on QAE -> John Hay Brief, Exec Summary & Lit Review: https://raw.githubusercontent.com/tboats/sps_superintendent/main/simulation-dry-run-qae-hay.md
+- Red-Team Verification Audit & Caveats: https://raw.githubusercontent.com/tboats/sps_superintendent/main/verification-and-red-team.md
+- Oct vs. Dec 16, 2026 Closure Matrix (CSV): https://raw.githubusercontent.com/tboats/sps_superintendent/main/data/closure-matrix-oct-vs-dec-2026.csv
+- Consolidated 281-URL Sources Catalog (CSV): https://raw.githubusercontent.com/tboats/sps_superintendent/main/data/sources-catalog.csv
+
+## Evidence Dossiers (Primary-Source Notes)
+- 01 Bio & NYC Early Career (1977-2021): https://raw.githubusercontent.com/tboats/sps_superintendent/main/evidence/01-bio-nyc-early-career.md
+- 02 Writings, Papers & Op-Eds: https://raw.githubusercontent.com/tboats/sps_superintendent/main/evidence/02-writings-papers-opeds.md
+- 03 Lansing SD Tenure (2021-2026): https://raw.githubusercontent.com/tboats/sps_superintendent/main/evidence/03-lansing-record.md
+- 04 Seattle Non-Closure Tenure (2025-2026): https://raw.githubusercontent.com/tboats/sps_superintendent/main/evidence/04-seattle-tenure-2026.md
+- 05 Seattle Closures & Dec 16 Audit (2026): https://raw.githubusercontent.com/tboats/sps_superintendent/main/evidence/05-seattle-closures-2026.md
+- 06 Speeches, Podcasts & Transcripts: https://raw.githubusercontent.com/tboats/sps_superintendent/main/evidence/06-speeches-interviews.md
