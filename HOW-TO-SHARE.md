@@ -4,16 +4,16 @@ No coding, accounts on GitHub, or paid tools required. Pick the option that matc
 
 ---
 
-## Option 1 — Easiest (30 Seconds, Works on Free ChatGPT, Claude, or Gemini)
+## Option 1 — Easiest (3 Simple Steps, Free ChatGPT / Claude / Perplexity / Gemini)
 
 Send parents this link: **`https://tboats.github.io/sps_superintendent/#ask-ai`**
 
-On that page, they can:
-1. Click **"Copy Simulation Prompt"** (or use the built-in **Prompt Builder** to paste their draft argument/testimony/email first).
-2. Open **ChatGPT**, **Claude**, or **Gemini** in a new chat.
-3. Paste it in and hit send.
-
-They immediately get a 6-part reaction breakdown (`Predicted Mode`, `[INFERRED SIMULATION]` internal monologue, `What Lands`, `What Bounces`, `Likely Response`, and `Honest Persuasion Upgrades`).
+1. **Step 1 — Tell us what you're writing:** Pick the message type (e.g., *2-minute Jan. 9 testimony* or *parent email*), pick the audience, and paste your draft (or click **"Try an example"**).
+2. **Step 2 — Click your favorite AI button:**
+   - **ChatGPT, Claude & Perplexity:** Open with a compact grounded prompt + your draft **already pre-filled in the chat box** — just press **Enter**! (The full 7,500-character prompt is *also* copied to your clipboard automatically if you prefer to press `⌘A` → `⌘V` for deeper detail.)
+   - **Gemini:** Copies the full prompt automatically and opens Gemini — just press **`⌘V`** (Mac) or **`Ctrl+V`** (Windows) and hit **Enter**.
+   - *Long documents:* If your draft is very long (> ~2,500 chars), URLs can't hold it — the button automatically copies the full prompt to your clipboard so you can paste it cleanly with one shortcut.
+3. **Step 3 — Read the 6-part feedback:** You get Predicted Mode, `[INFERRED SIMULATION]` internal reaction, What Lands, What Bounces, Likely Response, and 3–5 honest edits.
 
 ---
 
